@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+body {  background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+}
+
+        h1 {
+            color: red;
+        }
+
+        p {
+            color: darkblue;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+        }
+        </style>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+<title>My first website</title>
+</head>
+<body>
+
+    <h1>Hello bro</h1>
+    <h2>illslick</h2>
+    <p>Welcome to my website bro</p>
+    <p>This is my first website</p>
+    <p>My name is Jort <br> i am 16 Years old </p>
+    <hr>
+    <b>I like playing football with my friends</b><br> I laern to wrie a code </br>
+    <a href="https://www.google.com"></a>
+
+
+
+
+
+
+    <h1>hello!</h1>
+    <p>ເຮົາກຳລັງຮຽນຂຽນເວັບຢູ່</p>
+
+    <button onclick="showimage()">ລອງກົດເບິ່ງແມະ5555</button>
+    <br><br>
+
+   <img id="myimage" src="ลีง.jpg">
+
+    <style>
+        #myimage {
+            width: 300px;
+            margin: 20px auto;
+            display: block;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+        }
+        #myimage.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    </style>
+    <script>
+    function showimage() { 
+        var audio = new Audio('vine-boom-sound-effect_KT89XIq.mp3');
+        audio.play();
+         document.getElementById("myimage") .classList.toggle("show");
+    }
+        </script>
+</body>
+</html>
